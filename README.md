@@ -20,7 +20,7 @@ Notices what a WhatsApp message left out, in English, Hindi and Hinglish.
 
 Shows the face you know from the mirror in Google Meet and Microsoft Teams, so more people feel comfortable turning their camera on.
 
-<a href="https://github.com/JiyaBalyan/unmirror"><img src="https://github.com/JiyaBalyan/unmirror/raw/main/pictures/hero.png" width="640" alt="Unmirror"></a>
+<a href="https://github.com/JiyaBalyan/unmirror"><img src="https://github.com/JiyaBalyan/unmirror/raw/main/pictures/unmirror.png" width="640" alt="Unmirror"></a>
 
 ## Contact
 
