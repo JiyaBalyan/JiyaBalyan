@@ -12,7 +12,7 @@ Turns the raw file of a survey into clean, scored data and a report. **[Open it]
 
 ### [Report Checker](https://github.com/JiyaBalyan/report-checker)
 
-Checks a Word or PowerPoint report for sources that cannot be found, percentages that do not add up and figures that do not match. **[Open it](https://reportchecker.web.app)**.
+Checks a PDF, Word or PowerPoint report for sources that cannot be found, percentages that do not add up and figures that do not match. **[Open it](https://reportchecker.web.app)**.
 
 <a href="https://github.com/JiyaBalyan/report-checker"><img src="https://github.com/JiyaBalyan/report-checker/raw/main/pictures/first-page.png" width="640" alt="Report Checker"></a>
 
