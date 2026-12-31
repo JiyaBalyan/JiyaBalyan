@@ -1,33 +1,11 @@
-# Jiya Balyan
-
-I study applied psychology and build small tools for problems people have at work. I want to work in organisational psychology and consulting.
-
-## Projects
-
-### [Survey Cleaner](https://github.com/JiyaBalyan/survey-cleaner)
-
-Turns the raw file of a survey into clean, scored data and a report. **[Open it](https://surveycleaner.web.app)** or [get the Android app](https://github.com/JiyaBalyan/survey-cleaner#android-app).
-
-<a href="https://github.com/JiyaBalyan/survey-cleaner"><img src="https://github.com/JiyaBalyan/survey-cleaner/raw/main/pictures/first-page.png" width="640" alt="Survey Cleaner"></a>
-
-### [Report Checker](https://github.com/JiyaBalyan/report-checker)
-
-Checks a PDF, Word or PowerPoint report for sources that cannot be found, percentages that do not add up and figures that do not match. **[Open it](https://reportchecker.web.app)**.
-
-<a href="https://github.com/JiyaBalyan/report-checker"><img src="https://github.com/JiyaBalyan/report-checker/raw/main/pictures/first-page.png" width="640" alt="Report Checker"></a>
-
-### [Pixie Dust](https://github.com/JiyaBalyan/pixie-dust)
-
-Notices what a WhatsApp message left out, in English, Hindi and Hinglish.
-
-<a href="https://github.com/JiyaBalyan/pixie-dust"><img src="https://github.com/JiyaBalyan/pixie-dust/raw/main/pictures/hero.png" width="640" alt="Pixie Dust"></a>
-
-### [Unmirror](https://github.com/JiyaBalyan/unmirror)
-
-Shows the face you know from the mirror in Google Meet and Microsoft Teams, so more people feel comfortable turning their camera on.
-
-<a href="https://github.com/JiyaBalyan/unmirror"><img src="https://github.com/JiyaBalyan/unmirror/raw/main/pictures/unmirror.png" width="640" alt="Unmirror"></a>
-
-## Contact
-
-jiyabalyan.jb@gmail.com
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/hero-phone.svg"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/hero.svg" width="100%" align="top" alt="Jiya Balyan. I study applied psychology and build small tools for problems people have at work. I want to work in organisational psychology and consulting."></picture>
+<a href="https://github.com/JiyaBalyan/survey-cleaner"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner.png" width="100%" align="top" alt="Survey Cleaner: turns the raw file of a survey into clean, scored data and a report. Website and Android app."></picture></a>
+<a href="https://surveycleaner.web.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner-a-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner-a.png" width="50%" align="top" alt="Open the website (survey-cleaner)"></picture></a><a href="https://github.com/JiyaBalyan/survey-cleaner"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner-b-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/survey-cleaner-b.png" width="50%" align="top" alt="See how it works (survey-cleaner)"></picture></a>
+<a href="https://github.com/JiyaBalyan/report-checker"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker.png" width="100%" align="top" alt="Report Checker: finds sources that cannot be found, percentages that do not add up and figures that do not match. Website."></picture></a>
+<a href="https://reportchecker.web.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker-a-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker-a.png" width="50%" align="top" alt="Open the website (report-checker)"></picture></a><a href="https://github.com/JiyaBalyan/report-checker"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker-b-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/report-checker-b.png" width="50%" align="top" alt="See how it works (report-checker)"></picture></a>
+<a href="https://github.com/JiyaBalyan/pixie-dust"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/pixie-dust-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/pixie-dust.png" width="100%" align="top" alt="Pixie Dust: notices what a WhatsApp message left out, in English, Hindi and Hinglish. Chrome extension."></picture></a>
+<a href="https://github.com/JiyaBalyan/pixie-dust"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/pixie-dust-a-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/pixie-dust-a.png" width="100%" align="top" alt="See how it works (pixie-dust)"></picture></a>
+<a href="https://github.com/JiyaBalyan/unmirror"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror.png" width="100%" align="top" alt="Unmirror: shows others the face you know from the mirror in Google Meet and Microsoft Teams. Chrome extension."></picture></a>
+<a href="https://github.com/JiyaBalyan/unmirror/raw/main/unmirror.zip"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror-a-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror-a.png" width="50%" align="top" alt="Download it (unmirror)"></picture></a><a href="https://github.com/JiyaBalyan/unmirror"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror-b-phone.png"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/unmirror-b.png" width="50%" align="top" alt="See how it works (unmirror)"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/tools-phone.svg"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/tools.svg" width="100%" align="top" alt="Made with Python, JavaScript, HTML, CSS, pandas, NumPy, Pyodide, Firebase and Chrome extensions. Automatic tests: Survey Cleaner about 350, Pixie Dust 132, Report Checker 125."></picture>
+<a href="mailto:jiyabalyan.jb@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/contact-phone.svg"><img src="https://raw.githubusercontent.com/JiyaBalyan/JiyaBalyan/main/pictures/contact.svg" width="100%" align="top" alt="Write to jiyabalyan.jb@gmail.com"></picture></a></p>
