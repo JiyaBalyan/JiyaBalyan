@@ -16,11 +16,11 @@ Notices what a WhatsApp message left out, in English, Hindi and Hinglish.
 
 <a href="https://github.com/JiyaBalyan/pixie-dust"><img src="https://github.com/JiyaBalyan/pixie-dust/raw/main/pictures/hero.png" width="640" alt="Pixie Dust"></a>
 
-### [Unmirror for Meet and Teams](https://github.com/JiyaBalyan/unmirror-meet-teams)
+### [Unmirror](https://github.com/JiyaBalyan/unmirror)
 
-Fixes a camera picture that looks backwards to everyone else in a Google Meet or Microsoft Teams call.
+Shows the face you know from the mirror in Google Meet and Microsoft Teams, so more people feel comfortable turning their camera on.
 
-<a href="https://github.com/JiyaBalyan/unmirror-meet-teams"><img src="https://github.com/JiyaBalyan/unmirror-meet-teams/raw/main/pictures/hero.png" width="640" alt="Unmirror for Meet and Teams"></a>
+<a href="https://github.com/JiyaBalyan/unmirror"><img src="https://github.com/JiyaBalyan/unmirror/raw/main/pictures/hero.png" width="640" alt="Unmirror"></a>
 
 ## Contact
 
